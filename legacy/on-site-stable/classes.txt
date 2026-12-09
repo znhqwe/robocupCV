@@ -1,0 +1,16 @@
+apple
+banana
+brush
+peach
+pear
+sunflower seeds
+chocolate
+sausage
+water
+beverage
+canned_drink
+chips
+cup
+Headphones
+hanger
+milk

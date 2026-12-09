@@ -1,0 +1,8 @@
+# robocupCV 运行依赖（部署环境：Orange Pi AIpro / Ubuntu 22.04 / Python 3.9）
+# 安装：pip install -r requirements.txt
+# 另需系统级安装 Tesseract OCR 与中文语言包：
+#   sudo apt install tesseract-ocr tesseract-ocr-chi-sim
+onnxruntime==1.19.2
+opencv-python==4.10.0.84
+numpy>=1.24,<2.0
+pytesseract==0.3.13

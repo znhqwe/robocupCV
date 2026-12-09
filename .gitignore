@@ -1,0 +1,48 @@
+# ===== 模型与相机采集二进制（体积大 / 需自行准备，不入库）=====
+best.onnx
+*.onnx
+capture_one
+capture_one.exe
+capture_one.bin
+
+# ===== 运行时产物 =====
+color.jpg
+depth.raw
+result/
+debug_frames/
+*.log
+*.tmp
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 数据集 / 压缩包 / 历史版本（仅本地保留，不入库）=====
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.jpg
+*.jpeg
+*.png
+!docs/**/*.png
+!docs/**/*.jpg
